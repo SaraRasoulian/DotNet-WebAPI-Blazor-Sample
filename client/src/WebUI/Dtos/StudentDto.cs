@@ -10,7 +10,7 @@ public record StudentDto
     [RegularExpression(@"^[a-zA-Z0-9 ]+$", ErrorMessage = "Special characters are not accepted")]
     [MinLength(2, ErrorMessage = "First name must be at least 2 characters")]
     [MaxLength(50, ErrorMessage = "First name must be at most 50 characters")]
-    public string FirstName { get; set; } = null!;
+    public string firstName { get; set; } = null!;
 
     [Required(ErrorMessage = "Last name is required")]
     [RegularExpression(@"^[a-zA-Z0-9 ]+$", ErrorMessage = "Special characters are not accepted")]
